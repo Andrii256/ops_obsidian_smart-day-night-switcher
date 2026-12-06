@@ -76,7 +76,7 @@ export class SDNSPluginSettingTab extends PluginSettingTab {
 		const { containerEl } = this;
 		containerEl.empty();
 
-		this.statusEl = containerEl.createEl("div", { cls: "sdns-status" });
+		this.statusEl = containerEl.createDiv({ cls: "sdns-status" });
 		this.addPauseSetting(containerEl);
 
 		new Setting(containerEl).setName("📍 Location").setHeading();
@@ -90,7 +90,7 @@ export class SDNSPluginSettingTab extends PluginSettingTab {
 		this.addOffsetSetting(containerEl, "sunsetOffset", "dark", "sunset");
 
 		new Setting(containerEl).setName("📅 Schedule").setHeading();
-		this.scheduleEl = containerEl.createEl("div");
+		this.scheduleEl = containerEl.createDiv();
 
 		this.refresh();
 
@@ -174,8 +174,8 @@ export class SDNSPluginSettingTab extends PluginSettingTab {
 		const setting = new Setting(containerEl)
 			.setName("Coordinates")
 			.setDesc("Latitude and longitude of your city, as copied from a map.");
-		this.placeEl = setting.descEl.createEl("div", { cls: "sdns-place" });
-		const errorEl = setting.descEl.createEl("div", { cls: "sdns-error" });
+		this.placeEl = setting.descEl.createDiv({ cls: "sdns-place" });
+		const errorEl = setting.descEl.createDiv({ cls: "sdns-error" });
 		this.coordinatesErrorEl = errorEl;
 		const showError = (input: string) => {
 			errorEl.textContent = parseCoordinatesInput(input).error ?? "";
@@ -342,7 +342,7 @@ export class SDNSPluginSettingTab extends PluginSettingTab {
 					update();
 				});
 		});
-		setting.controlEl.createEl("span", { text: "min" });
+		setting.controlEl.createSpan({ text: "min" });
 		setting.addDropdown((dropdown) =>
 			dropdown
 				.addOptions({ before: `before ${event}`, after: `after ${event}` })
@@ -368,7 +368,7 @@ export class SDNSPluginSettingTab extends PluginSettingTab {
 
 		const coordinates = parseCoordinates(this.plugin.settings);
 		if (coordinates === null) {
-			statusEl.createEl("span", {
+			statusEl.createSpan({
 				text: "Enter your coordinates below to start switching automatically.",
 			});
 			return;
@@ -386,7 +386,7 @@ export class SDNSPluginSettingTab extends PluginSettingTab {
 		const next = getNextSwitch(now.getTime(), latitude, longitude, offsets);
 
 		statusEl.createEl("strong", { text: `${SCHEME_LABELS[colorScheme]} now` });
-		statusEl.createEl("span", {
+		statusEl.createSpan({
 			text: next
 				? ` · switches to ${next.colorScheme} ${formatDay(next.time, now)} at ${formatTime(next.time)}`
 				: " · no switch within the next day",

@@ -27,9 +27,9 @@ async function getJson(
 	url: string,
 	headers?: Record<string, string>
 ): Promise<unknown> {
-	let timer: ReturnType<typeof setTimeout> | undefined;
+	let timer: number | undefined;
 	const timeout = new Promise<null>((resolve) => {
-		timer = setTimeout(() => resolve(null), TIMEOUT_MS);
+		timer = window.setTimeout(() => resolve(null), TIMEOUT_MS);
 	});
 	try {
 		return await Promise.race([
@@ -39,7 +39,7 @@ async function getJson(
 	} catch {
 		return null;
 	} finally {
-		clearTimeout(timer);
+		window.clearTimeout(timer);
 	}
 }
 

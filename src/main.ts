@@ -20,7 +20,7 @@ const WAKE_CHECK_MS = 60 * 1000;
  * SDNS: Smart DayNight Switcher
  */
 export default class SDNSPlugin extends Plugin {
-	private timeout: ReturnType<typeof setTimeout> | null = null;
+	private timeout: number | null = null;
 	/** Wall-clock time of the next switch; null while nothing is scheduled. */
 	private nextChangeAt: number | null = null;
 	settings: SDNSPluginSettings = { ...DEFAULT_SETTINGS };
@@ -139,7 +139,7 @@ export default class SDNSPlugin extends Plugin {
 		this.setColorScheme(colorScheme);
 
 		this.nextChangeAt = Date.now() + msUntilNextChange;
-		this.timeout = setTimeout(
+		this.timeout = window.setTimeout(
 			this.checkAndSwitchColorScheme.bind(this),
 			msUntilNextChange
 		);
@@ -151,7 +151,7 @@ export default class SDNSPlugin extends Plugin {
 
 	private clearTimeout() {
 		if (this.timeout !== null) {
-			clearTimeout(this.timeout);
+			window.clearTimeout(this.timeout);
 			this.timeout = null;
 		}
 		this.nextChangeAt = null;

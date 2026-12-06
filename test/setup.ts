@@ -33,6 +33,14 @@ function createEl<K extends keyof HTMLElementTagNameMap>(
 	return el;
 }
 
+function createDiv(this: HTMLElement, o?: ElInfo | string) {
+	return createEl.call(this, "div", o);
+}
+
+function createSpan(this: HTMLElement, o?: ElInfo | string) {
+	return createEl.call(this, "span", o);
+}
+
 function empty(this: HTMLElement) {
 	this.replaceChildren();
 }
@@ -41,6 +49,6 @@ function setCssStyles(this: HTMLElement, styles: Partial<CSSStyleDeclaration>) {
 	Object.assign(this.style, styles);
 }
 
-Object.assign(HTMLElement.prototype, { createEl, empty, setCssStyles });
+Object.assign(HTMLElement.prototype, { createEl, createDiv, createSpan, empty, setCssStyles });
 
 export {};
