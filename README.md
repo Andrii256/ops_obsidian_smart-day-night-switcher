@@ -22,4 +22,4 @@ Feel free to open an issue in [this repository](https://github.com/Andrii256/ops
 
 ## Credits
 
-Sunrise and sunset are calculated with [SunCalc](https://github.com/mourner/suncalc) by Vladimir Agafonkin, whose formulas are based on the [Astronomy Answers](https://aa.quae.nl/en/reken/zonpositie.html) articles on the position of the sun.
+Sunrise and sunset are calculated with [SunCalc](https://github.com/mourner/suncalc) by Vladimir Agafonkin (BSD-2-Clause, see [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)), whose formulas are based on the [Astronomy Answers](https://aa.quae.nl/en/reken/zonpositie.html) articles on the position of the sun.
