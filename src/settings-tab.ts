@@ -441,7 +441,7 @@ export class SDNSPluginSettingTab extends PluginSettingTab {
 }
 
 /** Search text that finds this plugin's commands in Settings → Hotkeys. */
-const HOTKEYS_QUERY = "DayNight";
+const HOTKEYS_QUERY = "Auto Dark Mode";
 
 /** The bits of Obsidian's settings modal used below; not in the public API. */
 interface SettingModal {

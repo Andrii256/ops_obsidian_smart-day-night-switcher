@@ -321,7 +321,7 @@ describe("pause", () => {
 			"button"
 		);
 
-	it("opens the hotkeys tab and searches for DayNight", async () => {
+	it("opens the hotkeys tab and searches for the plugin", async () => {
 		const { plugin, containerEl } = await renderTab();
 		const inputEl = document.createElement("input");
 		const typed: string[] = [];
@@ -334,7 +334,7 @@ describe("pause", () => {
 
 		expect(openTabById).toHaveBeenCalledWith("hotkeys");
 		// The "input" event is what makes Obsidian filter the list.
-		expect(typed).toEqual(["DayNight"]);
+		expect(typed).toEqual(["Auto Dark Mode"]);
 	});
 
 	it("does nothing if Obsidian's settings internals are missing", async () => {

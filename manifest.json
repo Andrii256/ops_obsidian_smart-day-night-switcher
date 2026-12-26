@@ -1,9 +1,9 @@
 {
 	"id": "smart-day-night-switcher",
-	"name": "Smart DayNight switcher",
+	"name": "Auto Dark Mode: Sunrise & Sunset",
 	"version": "2.0.2",
 	"minAppVersion": "1.8.9",
-	"description": "Intelligently determines sunrise and sunset times and automatically switches the color scheme to light or dark mode.",
+	"description": "Automatically switch between light and dark mode at local sunrise and sunset. Auto day/night theme switcher with offsets, pause command and hotkey support. Works on desktop and mobile.",
 	"author": "Andrii Hrushetskyi",
 	"authorUrl": "https://github.com/Andrii256",
 	"fundingUrl": "",

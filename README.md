@@ -1,6 +1,6 @@
-# 🌓 Smart DayNight Switcher
+# 🌓 Auto Dark Mode: Sunrise & Sunset
 
-Calculates daily sunrise and sunset times for your location and automatically switches your Obsidian theme: light mode when the sun rises ☀️ and dark mode when it sets 🌒.
+Automatically switch between light and dark mode at local sunrise and sunset: Obsidian turns light when the sun rises ☀️ and dark when it sets 🌒.
 
 No more manual theme switching!
 
