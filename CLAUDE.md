@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Obsidian community plugin ("Auto Dark Mode: Sunrise & Sunset", formerly "Smart DayNight switcher"; id `smart-day-night-switcher`) that computes local sunrise/sunset from user-entered latitude/longitude and toggles Obsidian between light and dark color schemes. The repo is checked out directly inside a dev vault's `.obsidian/plugins/` folder, so a build output (`main.js`) is picked up by that vault on reload.
+Obsidian community plugin ("Auto Dark Mode (Sunrise and Sunset)", formerly "Smart DayNight switcher"; id `smart-day-night-switcher`; the directory delists names with punctuation other than `-`, `+` and parentheses) that computes local sunrise/sunset from user-entered latitude/longitude and toggles Obsidian between light and dark color schemes. The repo is checked out directly inside a dev vault's `.obsidian/plugins/` folder, so a build output (`main.js`) is picked up by that vault on reload.
 
 ## Commands
 

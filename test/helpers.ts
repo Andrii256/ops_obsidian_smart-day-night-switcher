@@ -8,7 +8,7 @@ export const createApp = () =>
 
 const manifest: PluginManifest = {
 	id: "smart-day-night-switcher",
-	name: "Auto Dark Mode: Sunrise & Sunset",
+	name: "Auto Dark Mode (Sunrise and Sunset)",
 	version: "0.0.0",
 	minAppVersion: "0.0.0",
 	author: "",

@@ -1,4 +1,4 @@
-# 🌓 Auto Dark Mode: Sunrise & Sunset
+# 🌓 Auto Dark Mode (Sunrise and Sunset)
 
 Automatically switch between light and dark mode at local sunrise and sunset: Obsidian turns light when the sun rises ☀️ and dark when it sets 🌒.
 
