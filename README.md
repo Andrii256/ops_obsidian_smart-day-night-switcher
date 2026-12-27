@@ -6,17 +6,17 @@ No more manual theme switching!
 
 Sunrise and sunset are calculated on your device. Two free services are used only to guess or name your location, and nothing else is sent anywhere (see the settings for details).
 
-## ❔️ Can it switch a bit before or after sunrise/sunset?
+## ℹ️ Can it switch a bit before or after sunrise/sunset?
 
 Yes. Set a sunrise and/or sunset offset (up to 3 hours) in the settings, e.g. to turn on dark mode 10 minutes before sunset.
 
-## ❔️ Can I turn it off for a while?
+## ℹ️ Can I turn it off for a while?
 
 Yes. Turn on “Pause automatic switching” in the settings, and Obsidian’s own light/dark setting applies until you turn it off. The “Pause or resume automatic switching” command does the same, and the “Set hotkey” button next to the toggle lets you give it a hotkey.
 
 ![Plugin settings tab in dark mode: status line, pause toggle, location, offsets and a seven-day sunrise and sunset schedule](docs/settings-tab.png)
 
-## 🐛💡 Found a bug or have a feature idea?
+## 💡 Found a bug or have a feature idea?
 
 Feel free to open an issue in [this repository](https://github.com/Andrii256/ops_obsidian_smart-day-night-switcher/issues). I’ll check it out and do my best to help!
 

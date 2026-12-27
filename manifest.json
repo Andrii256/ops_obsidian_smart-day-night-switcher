@@ -3,7 +3,7 @@
 	"name": "Auto Dark Mode (Sunrise and Sunset)",
 	"version": "2.0.4",
 	"minAppVersion": "1.8.9",
-	"description": "Automatically switch between light and dark mode at local sunrise and sunset. Auto day/night theme switcher with offsets, pause command and hotkey support. Works on desktop and mobile.",
+	"description": "Auto dark mode, automatic light, night, day mode. DayNight switcher, day night theme autoswitcher, auto switch, toggle, changer. Color scheme, appearance, local sunrise, sunset, sun, time, location, schedule. Offsets, pause, hotkey, desktop, mobile.",
 	"author": "Andrii Hrushetskyi",
 	"authorUrl": "https://github.com/Andrii256",
 	"fundingUrl": "",
